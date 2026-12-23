@@ -74,42 +74,6 @@ Click any image to open it at full size.
 
 I didn’t create these wallpapers and don’t claim any rights to them. They belong to their respective artists, and no license to reuse them is granted here.
 
-<details>
-<summary><b>Artist and source for each file</b></summary>
-
-| File | Artist | Source | License / permission |
-|------|--------|--------|----------------------|
-| `wallpaper-1.jpg` | Unknown | – | Unverified |
-| `wallpaper-10.jpg` | Unknown | – | Unverified |
-| `wallpaper-11.png` | Unknown | – | Unverified |
-| `wallpaper-12.jpg` | Unknown | – | Unverified |
-| `wallpaper-13.jpg` | Unknown | – | Unverified |
-| `wallpaper-14.png` | Unknown | – | Unverified |
-| `wallpaper-15.jpg` | Unknown | – | Unverified |
-| `wallpaper-16.png` | Unknown | – | Unverified |
-| `wallpaper-17.png` | Unknown | – | Unverified |
-| `wallpaper-18.png` | Unknown | – | Unverified |
-| `wallpaper-19.png` | Unknown | – | Unverified |
-| `wallpaper-2.png` | Unknown | – | Unverified |
-| `wallpaper-20.png` | Unknown | – | Unverified |
-| `wallpaper-21.png` | Unknown | – | Unverified |
-| `wallpaper-22.png` | Unknown | – | Unverified |
-| `wallpaper-23.png` | Unknown | – | Unverified |
-| `wallpaper-24.png` | Unknown | – | Unverified |
-| `wallpaper-25.jpg` | Unknown | – | Unverified |
-| `wallpaper-26.jpg` | Unknown | – | Unverified |
-| `wallpaper-27.jpg` | Unknown | – | Unverified |
-| `wallpaper-28.jpg` | Unknown | – | Unverified |
-| `wallpaper-3.jpg` | Unknown | – | Unverified |
-| `wallpaper-4.jpg` | Unknown | – | Unverified |
-| `wallpaper-5.png` | Unknown | – | Unverified |
-| `wallpaper-6.jpg` | Unknown | – | Unverified |
-| `wallpaper-7.png` | Unknown | – | Unverified |
-| `wallpaper-8.jpg` | Unknown | – | Unverified |
-| `wallpaper-9.png` | Unknown | – | Unverified |
-
-</details>
-
 ## ✉️ Are you the artist?
 
 [Open an issue](https://github.com/007HSingh/wallpapers/issues) and I’ll credit you or remove your work, whichever you prefer.
