@@ -70,6 +70,9 @@ Click any image to open it at full size.
 <td><a href="wallpaper-8.jpg"><img src="wallpaper-8.jpg" width="280" alt="wallpaper-8.jpg"></a><br><sub>wallpaper-8.jpg</sub></td>
 <td><a href="wallpaper-9.png"><img src="wallpaper-9.png" width="280" alt="wallpaper-9.png"></a><br><sub>wallpaper-9.png</sub></td>
 </tr>
+<tr>
+<td><a href="wallpaper-31.png"><img src="wallpaper-31.png" width="280" alt="wallpaper-31.png"></a><br><sub>wallpaper-31.png</sub></td>
+</tr>
 </table>
 
 ## 🎨 Credits
