@@ -2,9 +2,9 @@
 
 # 🌌 Wallpapers
 
-*28 backdrops for my [NixOS setup](https://github.com/007HSingh/NixOS)*
+*30 backdrops for my [NixOS setup](https://github.com/007HSingh/NixOS)*
 
-![Wallpapers](https://img.shields.io/badge/wallpapers-28-cba6f7?style=for-the-badge)
+![Wallpapers](https://img.shields.io/badge/wallpapers-30-cba6f7?style=for-the-badge)
 ![Theme](https://img.shields.io/badge/pairs_with-Catppuccin_Mocha-f5c2e7?style=for-the-badge)
 
 </div>
@@ -56,16 +56,18 @@ Click any image to open it at full size.
 <td><a href="wallpaper-28.jpg"><img src="wallpaper-28.jpg" width="280" alt="wallpaper-28.jpg"></a><br><sub>wallpaper-28.jpg</sub></td>
 </tr>
 <tr>
+<td><a href="wallpaper-29.png"><img src="wallpaper-29.png" width="280" alt="wallpaper-29.png"></a><br><sub>wallpaper-29.png</sub></td>
 <td><a href="wallpaper-3.jpg"><img src="wallpaper-3.jpg" width="280" alt="wallpaper-3.jpg"></a><br><sub>wallpaper-3.jpg</sub></td>
+<td><a href="wallpaper-30.png"><img src="wallpaper-30.png" width="280" alt="wallpaper-30.png"></a><br><sub>wallpaper-30.png</sub></td>
+</tr>
+<tr>
 <td><a href="wallpaper-4.jpg"><img src="wallpaper-4.jpg" width="280" alt="wallpaper-4.jpg"></a><br><sub>wallpaper-4.jpg</sub></td>
 <td><a href="wallpaper-5.png"><img src="wallpaper-5.png" width="280" alt="wallpaper-5.png"></a><br><sub>wallpaper-5.png</sub></td>
+<td><a href="wallpaper-6.jpg"><img src="wallpaper-6.jpg" width="280" alt="wallpaper-6.jpg"></a><br><sub>wallpaper-6.jpg</sub></td>
 </tr>
 <tr>
-<td><a href="wallpaper-6.jpg"><img src="wallpaper-6.jpg" width="280" alt="wallpaper-6.jpg"></a><br><sub>wallpaper-6.jpg</sub></td>
 <td><a href="wallpaper-7.png"><img src="wallpaper-7.png" width="280" alt="wallpaper-7.png"></a><br><sub>wallpaper-7.png</sub></td>
 <td><a href="wallpaper-8.jpg"><img src="wallpaper-8.jpg" width="280" alt="wallpaper-8.jpg"></a><br><sub>wallpaper-8.jpg</sub></td>
-</tr>
-<tr>
 <td><a href="wallpaper-9.png"><img src="wallpaper-9.png" width="280" alt="wallpaper-9.png"></a><br><sub>wallpaper-9.png</sub></td>
 </tr>
 </table>
